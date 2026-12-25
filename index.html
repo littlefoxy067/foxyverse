@@ -1,228 +1,58 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="FoxyVerse is a futuristic digital ecosystem blending AI, cloud infrastructure, and streaming experiences."
-    />
-    <title>FoxyVerse | Future Signal</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Orbitron:wght@500;700;800;900&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <div class="page-shell">
-      <div class="grid-glow grid-glow-1"></div>
-      <div class="grid-glow grid-glow-2"></div>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FOXY TECH — litfoxy.space</title>
+<meta name="description" content="FOXY TECH ecosystem: FOXY BOT, Foxy Music, Foxy AI, Videeo and more. Built in Kenya.">
+<link rel="icon" type="image/png" href="/favicon.png">
+<meta property="og:title" content="FOXY TECH — litfoxy.space">
+<meta property="og:description" content="One fox. Many dens. Explore the FOXY TECH ecosystem.">
+<meta property="og:image" content="https://litfoxy.space/mascot.png">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,sans-serif;background:#070b18;color:#eef2ff;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.glow{position:fixed;inset:0;background:radial-gradient(700px 400px at 85% -5%,rgba(255,122,24,.35),transparent 60%),radial-gradient(800px 500px at -10% 30%,rgba(34,211,238,.22),transparent 60%),radial-gradient(600px 400px at 50% 110%,rgba(168,85,247,.20),transparent 60%);pointer-events:none}
+header{position:relative;display:flex;justify-content:space-between;align-items:center;padding:20px 6vw}
+.logo{display:flex;gap:12px;align-items:center;font-weight:900;letter-spacing:.14em}.logo img{width:44px;height:44px;border-radius:50%;border:2px solid #ff7a18}
+nav{display:flex;gap:22px;color:#aeb9d9;font-weight:600}nav a:hover{color:#fff}
+.hero{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:4vh 6vw 6vh}
+.kicker{color:#ffb066;font-weight:800;letter-spacing:.22em;font-size:13px}
+h1{font-size:clamp(44px,7vw,92px);line-height:.95;margin:14px 0}h1 span{background:linear-gradient(90deg,#ff7a18,#ffc24d,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#b9c3e2;font-size:19px;line-height:1.6;max-width:620px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}.btn{padding:14px 22px;border-radius:999px;font-weight:800;background:linear-gradient(90deg,#ff7a18,#ff9f2e);color:#161006}.btn.ghost{background:rgba(255,255,255,.06);color:#fff;border:1px solid rgba(255,255,255,.18)}
+.foxwrap{position:relative;text-align:center}.foxwrap img{width:min(430px,85vw);filter:drop-shadow(0 30px 60px rgba(255,122,24,.35))}
+.orbit{position:absolute;inset:6% 2%;border:1px dashed rgba(255,255,255,.18);border-radius:50%;animation:spin 36s linear infinite}
+.orbit i{position:absolute;width:12px;height:12px;border-radius:50%;background:#22d3ee;top:4%;left:50%}.orbit i:nth-child(2){background:#ff7a18;top:88%;left:12%}.orbit i:nth-child(3){background:#c084fc;top:55%;left:96%}
+@keyframes spin{to{transform:rotate(360deg)}}
+section{position:relative;padding:30px 6vw 70px}h2{font-size:clamp(30px,4vw,48px);margin:0 0 8px}.sub{color:#9fb0d8;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:24px;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:rgba(255,150,50,.7)}
+.tag{display:inline-block;font-size:11px;font-weight:900;letter-spacing:.16em;padding:6px 10px;border-radius:999px;background:rgba(255,122,24,.16);color:#ffb066}
+.card h3{font-size:24px;margin:14px 0 8px}.card p{color:#aeb9d9;line-height:1.55;min-height:72px}.go{font-weight:900;color:#7dd3fc}
+footer{position:relative;padding:34px 6vw;border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;color:#93a3c9}
+@media(max-width:820px){.hero{grid-template-columns:1fr}nav{display:none}}
+</style></head><body><div class="glow"></div>
+<header><a class="logo" href="/"><img src="/favicon.png" alt="FOXY TECH mascot">FOXY TECH</a>
+<nav><a href="#ecosystem">Ecosystem</a><a href="https://foxy.us.ci">FOXY BOT</a><a href="https://github.com/littlefoxy067">GitHub</a></nav></header>
+<main>
+<div class="hero"><div>
+<div class="kicker">LITFOXY.SPACE · BUILT IN KENYA</div>
+<h1>One fox.<br><span>Many dens.</span></h1>
+<p>FOXY TECH is a growing pack of tools — a WhatsApp bot, music, AI, lyric videos and downloads — all built, tested and shipped from one den.</p>
+<div class="cta"><a class="btn" href="#ecosystem">Explore the pack</a><a class="btn ghost" href="https://foxy.us.ci">Meet FOXY BOT</a></div>
+</div><div class="foxwrap"><div class="orbit"><i></i><i></i><i></i></div><img src="/mascot.png" alt="FOXY TECH fox mascot"></div></div>
 
-      <header class="topbar">
-        <nav class="nav container">
-          <div class="brand" aria-label="FoxyVerse home">
-            <span class="brand-mark">F</span>
-            <span class="brand-text">FoxyVerse</span>
-          </div>
-
-          <div class="nav-links">
-            <a href="#ecosystem">Ecosystem</a>
-            <a href="#vision">Vision</a>
-            <a href="#signals">Signals</a>
-            <a href="#launch">Launch</a>
-          </div>
-
-          <a href="#launch" class="nav-button">Enter Grid</a>
-        </nav>
-      </header>
-
-      <main>
-        <section class="hero container" id="launch">
-          <div class="hero-copy">
-            <span class="eyebrow">NEXT-GEN DIGITAL ECOSYSTEM</span>
-            <h1>
-              Where <span class="glitch" data-text="AI">AI</span> meets
-              <span class="glow-text">streaming</span>, cloud, and culture.
-            </h1>
-            <p>
-              FoxyVerse is a neon-lit universe built for creators, operators, and dreamers
-              who want to power the next wave of digital experiences.
-            </p>
-
-            <div class="cta-row">
-              <a href="#ecosystem" class="primary-btn">Explore Ecosystem</a>
-              <a href="#vision" class="secondary-btn">View Vision</a>
-            </div>
-
-            <ul class="mini-stats" aria-label="Key stats">
-              <li><strong>24/7</strong><span>signal uptime</span></li>
-              <li><strong>∞</strong><span>creative loops</span></li>
-              <li><strong>3x</strong><span>faster launch</span></li>
-            </ul>
-          </div>
-
-          <div class="hero-visual" aria-label="FoxyVerse visual interface">
-            <div class="orb orb-one"></div>
-            <div class="orb orb-two"></div>
-            <div class="panel panel-main">
-              <div class="panel-head">
-                <span class="dot red"></span>
-                <span class="dot amber"></span>
-                <span class="dot green"></span>
-                <span class="panel-title">foxiverse.ai</span>
-              </div>
-
-              <div class="screen">
-                <div class="signal-line signal-line-1"></div>
-                <div class="signal-line signal-line-2"></div>
-                <div class="signal-line signal-line-3"></div>
-
-                <div class="screen-card card-a">
-                  <span class="card-label">STREAM</span>
-                  <strong>NovaLoop</strong>
-                  <small>Live signal engine</small>
-                </div>
-
-                <div class="screen-card card-b">
-                  <span class="card-label">AI</span>
-                  <strong>Signal Forge</strong>
-                  <small>Autonomous actions</small>
-                </div>
-
-                <div class="ring-wrap">
-                  <div class="ring ring-outer"></div>
-                  <div class="ring ring-inner"></div>
-                  <div class="ring-core">SYNC</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="stats container" aria-label="Important metrics">
-          <div class="stat-box">
-            <span class="stat-number">AI</span>
-            <span class="stat-copy">Adaptive systems</span>
-          </div>
-          <div class="stat-box">
-            <span class="stat-number">CLOUD</span>
-            <span class="stat-copy">Fast deployment</span>
-          </div>
-          <div class="stat-box">
-            <span class="stat-number">STREAM</span>
-            <span class="stat-copy">Continuous content</span>
-          </div>
-          <div class="stat-box">
-            <span class="stat-number">BRAND</span>
-            <span class="stat-copy">Cultural identity</span>
-          </div>
-        </section>
-
-        <section class="ecosystem container" id="ecosystem">
-          <div class="section-heading">
-            <span class="eyebrow">ECOSYSTEM</span>
-            <h2>Built to move at the speed of the future.</h2>
-          </div>
-
-          <div class="feature-grid">
-            <article class="feature-card">
-              <div class="icon-box">01</div>
-              <h3>AI Intelligence</h3>
-              <p>Autonomous agents, workflows, and smart operations designed for rapid response.</p>
-            </article>
-
-            <article class="feature-card">
-              <div class="icon-box">02</div>
-              <h3>Cloud Backbone</h3>
-              <p>Scalable infrastructure for products, services, and experiences that need to scale instantly.</p>
-            </article>
-
-            <article class="feature-card">
-              <div class="icon-box">03</div>
-              <h3>Stream Engine</h3>
-              <p>Connected media experiences that feel alive, immersive, and highly engaging.</p>
-            </article>
-
-            <article class="feature-card">
-              <div class="icon-box">04</div>
-              <h3>Signal Design</h3>
-              <p>Creative systems, product design, and branding that make technology feel iconic.</p>
-            </article>
-          </div>
-        </section>
-
-        <section class="vision container" id="vision">
-          <div class="vision-copy">
-            <span class="eyebrow">VISION</span>
-            <h2>We don't just build apps. We create digital worlds.</h2>
-            <p>
-              FoxyVerse blends storytelling, software, and culture into one vivid digital identity.
-              It turns tools into experiences and experiences into communities.
-            </p>
-          </div>
-
-          <div class="vision-panel">
-            <div class="stack-list">
-              <div>
-                <span>Design</span>
-                <strong>Cyberpunk + luxury</strong>
-              </div>
-              <div>
-                <span>Tech</span>
-                <strong>AI + Cloud + Stream</strong>
-              </div>
-              <div>
-                <span>Energy</span>
-                <strong>High-impact systems</strong>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="signals container" id="signals">
-          <div class="section-heading">
-            <span class="eyebrow">SIGNAL FEED</span>
-            <h2>What powers the grid.</h2>
-          </div>
-
-          <div class="signal-grid">
-            <div class="signal-card large">
-              <span class="tag">CORE</span>
-              <h3>Creator infrastructure</h3>
-              <p>Everything built for engagement, automation, and standout digital experiences.</p>
-            </div>
-            <div class="signal-card">
-              <span class="tag">OPS</span>
-              <h3>Launch velocity</h3>
-              <p>Ship fast, scale faster, and turn traction into momentum.</p>
-            </div>
-            <div class="signal-card">
-              <span class="tag">AI</span>
-              <h3>Intelligent systems</h3>
-              <p>Smarter workflows that evolve with the people using them.</p>
-            </div>
-          </div>
-        </section>
-      </main>
-
-      <footer class="footer">
-        <div class="container footer-inner">
-          <div>
-            <div class="brand footer-brand">
-              <span class="brand-mark">F</span>
-              <span class="brand-text">FoxyVerse</span>
-            </div>
-          </div>
-
-          <p>Built for the next signal.</p>
-          <a href="#launch" class="footer-button">Enter the Grid</a>
-        </div>
-      </footer>
-    </div>
-
-    <script src="script.js"></script>
-  </body>
-</html>
+<section id="ecosystem"><h2>The ecosystem</h2><p class="sub">Live products, one home. Tap a den to jump in.</p>
+<div class="grid">
+<a class="card" href="https://foxy.us.ci"><span class="tag">FLAGSHIP · WHATSAPP</span><h3>FOXY BOT</h3><p>Smart WhatsApp bot with 200+ commands — downloads, AI, group tools, stickers and payments.</p><span class="go">foxy.us.ci →</span></a>
+<a class="card" href="https://music.litfoxy.space"><span class="tag">MUSIC</span><h3>Foxy Music</h3><p>Search, play and download music and social videos. Shazam, charts, lyrics and an audio studio.</p><span class="go">music.litfoxy.space →</span></a>
+<a class="card" href="https://foxy.litfoxy.space"><span class="tag">AI CHAT</span><h3>Foxy AI</h3><p>Chat with Foxy AI — search, vision and smart answers in a clean, fast interface.</p><span class="go">foxy.litfoxy.space →</span></a>
+<a class="card" href="https://videeo.litfoxy.space"><span class="tag">LYRIC VIDEOS</span><h3>Videeo</h3><p>Turn a song into a code-typing lyric video, synced line by line.</p><span class="go">videeo.litfoxy.space →</span></a>
+<a class="card" href="https://github.com/littlefoxy067/foxy-ai-apk/releases"><span class="tag">OFFLINE AI</span><h3>Foxy AI Offline</h3><p>On-device AI that works without internet. Download once, chat anywhere.</p><span class="go">Get the app →</span></a>
+<a class="card" href="https://novel.litfoxy.space"><span class="tag">READING</span><h3>Novel Hub</h3><p>A cozy corner for novels and stories, built for readers.</p><span class="go">novel.litfoxy.space →</span></a>
+<a class="card" href="https://apks.litfoxy.space"><span class="tag">DOWNLOADS</span><h3>APK Downloads</h3><p>Grab Android apps and tools from the FOXY TECH shelf.</p><span class="go">apks.litfoxy.space →</span></a>
+<a class="card" href="https://spotify.litfoxy.space"><span class="tag">SPOTIFY TOOL</span><h3>Foxy Frequency</h3><p>A Spotify companion tool from the FOXY TECH lab.</p><span class="go">spotify.litfoxy.space →</span></a>
+</div></section>
+</main>
+<footer><span>© 2026 FOXY TECH · litfoxy.space</span><span><a href="https://github.com/littlefoxy067">GitHub</a> · <a href="https://instagram.com/little_foxy067">Instagram</a></span></footer>
+</body></html>
